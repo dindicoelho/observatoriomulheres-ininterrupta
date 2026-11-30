@@ -1,12 +1,12 @@
 {
-  "signature": "panorama:2026-10-30:22:pun0:sim0",
+  "signature": "punitivista:PRC56/2026:2026-11-30",
   "render": {
-    "headline": "Câmara avança em 22 propostas sobre direitos das mulheres em um mês",
-    "o_que_propoe": "Nos últimos 30 dias, foram apresentados ou votados projetos sobre direitos das mulheres na Câmara dos Deputados. A maioria (20) são mudanças incrementais, como aprimoramentos em políticas existentes. Dois projetos têm escopo estrutural, buscando transformar marcos legais.",
-    "onde_esta": "Período analisado: desde 30 de outubro de 2026. Os projetos estão em diferentes fases de tramitação, desde apresentação até votação em comissões e plenário.",
-    "o_que_se_decide": "O passo a passo revela a prioridade do Congresso em políticas de proteção e avanço de direitos femininos. A maioria sendo incremental indica foco em aperfeiçoar legislação vigente; os dois projetos estruturais sugerem debate sobre mudanças mais profundas na lei.",
-    "link_label": "Ver panorama completo"
+    "headline": "Câmara tramita perda de mandato para deputados que cometerem violência política de gênero",
+    "o_que_propoe": "O projeto altera o Código de Ética e Decoro Parlamentar para estabelecer a perda de mandato como punição para parlamentares que praticarem violência política de gênero. Hoje, a legislação não prevê essa consequência específica.",
+    "onde_esta": "Em tramitação na Mesa Diretora desde 30 de novembro de 2026, aguardando parecer ou designação de relator.",
+    "o_que_se_decide": "Se deputados e deputadas acusados de violência política contra mulheres podem perder o mandato. A decisão pesa entre proteger parlamentares mulheres de assédio e intimidação versus a gravidade de remover alguém eleito.",
+    "link_label": "Ver na Câmara"
   },
-  "generated_at": "2026-11-29",
-  "tier": "panorama"
+  "generated_at": "2026-11-30",
+  "tier": "punitivista"
 }
