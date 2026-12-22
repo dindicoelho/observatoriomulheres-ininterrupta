@@ -114,6 +114,7 @@
     198197,
     198783,
     204351,
+    204353,
     204355,
     204356,
     204365,
@@ -383,14 +384,14 @@
     "226179": "VICE-GOVERNADOR",
     "231911": "DEPUTADO ESTADUAL"
   },
-  "atualizado": "2026-12-20",
-  "geracao_tse": "20/12/2026 08:31:30",
+  "atualizado": "2026-12-22",
+  "geracao_tse": "22/12/2026 08:30:28",
   "fonte": "TSE — Portal de Dados Abertos, consulta_cand",
   "url_fonte": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip",
   "chave_cruzamento": "CPF (API da Câmara × NR_CPF_CANDIDATO do TSE)",
   "registros_julgados": false,
-  "total_candidatos": 333,
+  "total_candidatos": 334,
   "total_outros_cargos": 47,
-  "total_deputados_analisados": 407,
+  "total_deputados_analisados": 408,
   "sem_candidatura": 27
 }
