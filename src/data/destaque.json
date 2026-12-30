@@ -1,15 +1,15 @@
 {
   "destaque": {
     "categoria": "panorama",
-    "selo": "DESTAQUE — 28 dez 2026",
-    "headline": "Câmara avança com 54 projetos sobre direitos das mulheres em um mês",
-    "anchor": "54 proposições · 30 dias · desde 28 nov 2026",
-    "o_que_propoe": "Um panorama dos últimos 30 dias mostra que a Câmara tramitou 54 proposições relacionadas a direitos das mulheres. A maioria (52) tem foco protetivo—como ampliar acesso a políticas públicas, segurança e assistência. Outras 2 seguem linha punitivista, aumentando penas.",
-    "onde_esta": "Levantamento do período entre 28 de novembro de 2026 e agora, abrangendo proposições em diferentes fases de tramitação na Câmara dos Deputados.",
-    "o_que_se_decide": "O volume revela a prioridade legislativa: a maioria das iniciativas busca proteger e ampliar direitos em vez de apenas punir crimes. Mas mostra também a fragmentação—42 projetos são incrementais (pequenas mudanças), enquanto 8 são estruturais (reformas maiores).",
+    "selo": "DESTAQUE — 30 dez 2026",
+    "headline": "54 propostas sobre direitos das mulheres tramitam na Câmara em 30 dias",
+    "anchor": "54 proposições · 30 dias · desde 30 nov 2026",
+    "o_que_propoe": "Um panorama de projetos em votação ou discussão no período mostra 52 com foco protetor (delegacias especializadas, acolhimento a vítimas, licenças), 2 com aumento de penas, e diversas mudanças incrementais em políticas existentes.",
+    "onde_esta": "Levantamento do período de 30 de novembro de 2026 abrange propostas em diferentes fases: desde apresentações iniciais até votações iminentes em comissões e plenário.",
+    "o_que_se_decide": "Se o Congresso avança principalmente em reforço de redes de proteção (maioria) ou se envereda também por endurecimento penal; qual a prioridade real entre políticas estruturais (8) e ajustes pontuais (42).",
     "pl_ref": "",
     "link": "https://www.camara.leg.br/buscaProposicoesWeb",
-    "link_label": "Ver panorama completo",
-    "updated_at": "2026-12-28"
+    "link_label": "Ver panorama de propostas",
+    "updated_at": "2026-12-30"
   }
 }
