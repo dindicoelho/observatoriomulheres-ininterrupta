@@ -1,15 +1,15 @@
 {
   "destaque": {
     "categoria": "panorama",
-    "selo": "DESTAQUE — 30 dez 2026",
-    "headline": "54 propostas sobre direitos das mulheres tramitam na Câmara em 30 dias",
-    "anchor": "54 proposições · 30 dias · desde 30 nov 2026",
-    "o_que_propoe": "Um panorama de projetos em votação ou discussão no período mostra 52 com foco protetor (delegacias especializadas, acolhimento a vítimas, licenças), 2 com aumento de penas, e diversas mudanças incrementais em políticas existentes.",
-    "onde_esta": "Levantamento do período de 30 de novembro de 2026 abrange propostas em diferentes fases: desde apresentações iniciais até votações iminentes em comissões e plenário.",
-    "o_que_se_decide": "Se o Congresso avança principalmente em reforço de redes de proteção (maioria) ou se envereda também por endurecimento penal; qual a prioridade real entre políticas estruturais (8) e ajustes pontuais (42).",
+    "selo": "DESTAQUE — 31 dez 2026",
+    "headline": "Câmara avança 53 propostas sobre direitos das mulheres em dezembro",
+    "anchor": "53 proposições · 30 dias · desde 01 dez 2026",
+    "o_que_propoe": "Nos últimos 30 dias, foram apresentados ou votados 53 projetos relacionados a direitos das mulheres. A maioria (41) faz mudanças incrementais em leis existentes, enquanto 8 propõem reformas estruturais. Apenas 1 tem foco punitivista; 52 adotam abordagem protetiva.",
+    "onde_esta": "Dados referentes ao período desde 1º de dezembro de 2026, cobrindo movimentação atual na Câmara dos Deputados.",
+    "o_que_se_decide": "O volume mostra se há prioridade legislativa para políticas de proteção e direitos das mulheres. A proporção entre mudanças incrementais e estruturais indica se o debate está em ajustes pontuais ou em reformas mais profundas.",
     "pl_ref": "",
     "link": "https://www.camara.leg.br/buscaProposicoesWeb",
-    "link_label": "Ver panorama de propostas",
-    "updated_at": "2026-12-30"
+    "link_label": "Ver panorama completo",
+    "updated_at": "2026-12-31"
   }
 }
