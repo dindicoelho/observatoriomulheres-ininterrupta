@@ -1,12 +1,12 @@
 {
-  "signature": "panorama:2026-12-01:53:pun1:sim4",
+  "signature": "panorama:2026-12-02:51:pun1:sim4",
   "render": {
-    "headline": "Câmara avança 53 propostas sobre direitos das mulheres em dezembro",
-    "o_que_propoe": "Nos últimos 30 dias, foram apresentados ou votados 53 projetos relacionados a direitos das mulheres. A maioria (41) faz mudanças incrementais em leis existentes, enquanto 8 propõem reformas estruturais. Apenas 1 tem foco punitivista; 52 adotam abordagem protetiva.",
-    "onde_esta": "Dados referentes ao período desde 1º de dezembro de 2026, cobrindo movimentação atual na Câmara dos Deputados.",
-    "o_que_se_decide": "O volume mostra se há prioridade legislativa para políticas de proteção e direitos das mulheres. A proporção entre mudanças incrementais e estruturais indica se o debate está em ajustes pontuais ou em reformas mais profundas.",
-    "link_label": "Ver panorama completo"
+    "headline": "Câmara avança com 51 propostas sobre direitos das mulheres em um mês",
+    "o_que_propoe": "No período de 30 dias até agora, foram apresentados ou avançaram projetos de lei na Câmara que tratam de direitos das mulheres. A maioria (39) é incremental — ajusta leis existentes. Oito propostas são estruturais, mudando políticas inteiras. Apenas uma é punitivista, focando em aumentar penas.",
+    "onde_esta": "Panorama do mês de dezembro de 2026, com propostas em diferentes fases de tramitação na Câmara dos Deputados, desde apresentação até votação em plenário.",
+    "o_que_se_decide": "O volume mostra a prioridade legislativa dada a direitos das mulheres. A concentração em medidas protetivas (50 das 51) e incrementais indica foco em reforçar proteções existentes e fechar brechas, em vez de criar agendas radicalmente novas.",
+    "link_label": "Ver propostas"
   },
-  "generated_at": "2026-12-31",
+  "generated_at": "2027-01-01",
   "tier": "panorama"
 }
